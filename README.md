@@ -1,0 +1,1 @@
+The Clap Switch is a sound-activated circuit that toggles devices on/off via clap detection. Using a microphone sensor, transistor amplifier, and 555 Timer IC, it triggers a relay to control lights or appliances. This beginner project demonstrates real-life concepts of automation, sound sensing, and signal processing.
